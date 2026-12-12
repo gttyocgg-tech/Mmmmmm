@@ -1,0 +1,8 @@
+# O site Vila ao Vivo e o controle de estado (esteira.py novo/marcar/checar/painel/sync)
+# rodam apenas com a biblioteca padrão do Python 3.10+.
+# Instale estes pacotes opcionais apenas se for usar geração de voz local (OmniVoice)
+# e conferência/transcrição local com faster-whisper:
+
+numpy>=1.26.0
+soundfile>=0.12.1
+faster-whisper>=1.0.0
